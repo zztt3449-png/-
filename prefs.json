@@ -1,0 +1,5 @@
+[
+{"id":"app","createdAt":"2026-11-22T18:33:48.11278+00:00","updatedAt":"2026-11-22T18:33:48.11278+00:00","ownerId":"0410dfea-f89d-447b-87b4-164210b3c501","data":{"currency":"د.ع","dialCode":"964"}},
+{"id":"app","createdAt":"2026-11-22T18:45:25.234922+00:00","updatedAt":"2026-11-28T18:19:42.754492+00:00","ownerId":"b60a8554-f700-4d7d-b25c-40fa62d0278b","data":{"currency":"د.ع","dialCode":"964","waNumber":"9647716438041","ownerName":"منتظر الكهربائي"}},
+{"id":"app","createdAt":"2026-11-23T21:38:06.092464+00:00","updatedAt":"2026-11-28T18:10:00.264009+00:00","ownerId":"94a815a5-32d6-4256-b74a-a6279fa5d5d5","data":{"currency":"د.ع4000","dialCode":"964","waNumber":"9647705570278","ownerName":"منتظر الكهربائي"}}
+]
